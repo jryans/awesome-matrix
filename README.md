@@ -63,6 +63,10 @@ obvious category to fit into on the matrix.org website.
   ([Repo](https://github.com/opsdroid/opsdroid),
   [Chat](https://matrix.to/#/#opsdroid-general:matrix.org)) `Apache-2.0`
   `Python`
+- [IdealChat](https://github.com/dagangtj/IdealChat) - Self-hosted group chat
+  where people and several AI assistants share a Matrix room, with a gateway
+  that routes mentions and a desktop connector.
+  ([Repo](https://github.com/dagangtj/IdealChat)) `MIT` `Python`
 
 ### Single Purpose Bots
 
